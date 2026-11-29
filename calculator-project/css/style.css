@@ -1,0 +1,95 @@
+body {
+    background-color: rgb(234, 228, 216);
+}
+
+.container {
+    border: 2px solid black;
+    margin: auto;
+    border-radius: 20px;
+    width: 350px;
+    height: 450px;
+    background-color: #111520;
+    box-shadow: 4px 4px 8px #afc1f2;
+}
+
+.result {
+    border: 2px groove black;
+    margin: auto;   
+    border-radius: 20px;
+    margin-top: 8px;
+    width: 330px;
+    height: 100px;
+    background-color: #212531;
+    color: antiquewhite;
+    padding: 10px 14px;
+    box-sizing: border-box;
+    text-align: right;
+}
+
+#history {
+    font-size: 16px;
+    opacity: 0.75;
+    min-height: 22px;
+}
+
+#result {
+    font-size: 36px;
+}
+
+.buttonR {
+    padding: 8px;
+}
+
+.buttonR2 {
+    padding: 8px;
+}
+
+.num {
+    border: 2px solid black;
+    border-radius: 20px;
+    width: 80px;
+    height: 50px;
+    padding: 14px;
+    background-color: #242736;
+    color: antiquewhite;
+}
+
+.zero {
+    border: 2px solid black;
+    border-radius: 20px;
+    width: 164px;
+    height: 50px;
+    padding: 14px;
+    background-color: #242736;
+    color: rgb(255, 255, 255);
+} 
+
+.origin {
+    border: 2px solid black;
+    border-radius: 20px;
+    width: 80px;
+    height: 50px;
+    padding: 14px;
+    background-color: #505774;
+    color: antiquewhite;
+}  
+
+.operator {
+    border: 2px solid black;
+    border-radius: 20px;
+    width: 80px;
+    height: 50px;
+    padding: 14px;
+    background-color: #fe7e05;
+    color: antiquewhite;
+}
+
+.equal {
+    border: 2px solid black;
+    border-radius: 20px;
+    width: 80px;
+    height: 50px;
+    padding: 14px;
+    background-color: #fe7e05;
+    color: antiquewhite;
+}
